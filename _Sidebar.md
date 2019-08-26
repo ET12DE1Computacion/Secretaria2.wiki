@@ -1,5 +1,10 @@
 # Indice
-* [1. Configuración del entorno][https://github.com/ET12DE1Computacion/Secretaria/wiki/Configuraci%C3%B3n]
-* [2. Deploy][https://github.com/ET12DE1Computacion/Secretaria/wiki/Deploy]
-* [3. Base de datos][https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos]
-* [4. Aplicación][https://github.com/ET12DE1Computacion/Secretaria/wiki/Aplicaci%C3%B3n]
+* [1. Configuración del entorno][configuracion]
+* [2. Deploy][deploy]
+* [3. Base de datos][basededatos]
+* [4. Aplicación][aplicacion]
+
+[configuracion]: https://github.com/ET12DE1Computacion/Secretaria/wiki/Configuraci%C3%B3n
+[deploy]: https://github.com/ET12DE1Computacion/Secretaria/wiki/Deploy
+[basededatos]: https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos
+[aplicacion]: https://github.com/ET12DE1Computacion/Secretaria/wiki/Aplicaci%C3%B3n
