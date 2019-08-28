@@ -21,13 +21,13 @@ En esta tabla se almacenan las faltas del alumno y almacenando: la fecha de la f
 - **idTipoFalta:** Es una FK en esta tabla, y PK en la tabla tipoFalta. 
 - **idTipoAusencia:** Es una FK en esta tabla, y una PK en la tabla tipoAusencia.
 
-## tipoFalta
+## TipoFalta
 En esta tabla se almacena los tipos de falta esto se refiere a que materia falto el alumno.
 ### Atributos
 - **idTipoFalta:** Es el atributo que identifica el tipo de falta.
 - **tipoFalta:** Es el atributo que expresa la falta.
 
-## asistenciaCurso
+## AsistenciaCurso
 En esta tabla se almacena las asistencias tomadas en el curso a los alumnos.
 ### Atributos
 - **idCurso:** Es el atributo que identifica al curso.
@@ -39,8 +39,61 @@ En esta tabla se almacena las asistencias tomadas en el curso a los alumnos.
 
 
 # Datos Personales
-## tipoDocumento
+## TipoDocumento
 En esta tabla se almacena el tipo de documento que posee la persona.
 ### Atributos
 - **idTipoDocumento:** Es el atributo que contiene el documento expresado con valor numerico.
 - **tipoDocumento:** Es el atributo que indica si lapersona es de este pais o no.
+
+# Nacionalidad
+En esta tabla se almacena la nacionalidad de los alumnos.
+### Atributos
+- **idNacionalidad:** Es el atributo que identifica la nacionalidad.
+- **Nacionalidad:** Es el atributo que contiene la nacionalidad.
+
+# DominioMail
+En esta tabla contiene los dominios de un mail: gmail. yahoo, etc.
+### Atributos
+- **idDominioMail:** Es el atributo que identifica el dominio del mail.
+- **dominio:** Es el atributo que contiene el dominio del mail.
+
+# Domicilio
+En esta tabla contiene el lugar en el que esta actualmente viviendo la persona el domicilio.
+### Atributos
+- **idDomicilio:** Es el atributo que identifica el Domicilio.
+- **calle:** Es el atributo que contiene la calle en la que esta hubicado el domicilio.
+- **altura:** Es el atributo que contiene la Altura en la que esta hubicadoel domicilio .
+- **piso:** Es el atributo que indica el piso del departamento de la persona.
+- **departamento:** Es el atributo que contiene el departamento de la persona.
+- **codigoPostal:** Es el atributo que contiene el codigo postal del domicilio. 
+- **observacionDomicilio:** Especificacion del sub domicilio en casos puntuales.
+- **idLocalidad:** Es el atributo que identifica la localidad.
+#### Relaciones
+- **idLocalidad** Es el FK de esta tabla, y el PK de la tabla localidad.
+
+# Localidad
+En esta tabla contiene La localididad en la que se encuentra el domicilio de la persona.
+### Atributos
+- **idLocalidad:** Es el atributo que identifica la localidad.
+- **localidad:** Es el atributo que contiene la localidad.
+
+# Persona
+En esta tabla representa a una individuo de la raza humana.
+### Atributos
+- **idPersona:** Es el atributo que identifica a la persona.
+- **idTipoDocumento:** Es el atributo que identifica al tipo de documento.
+- **nmrDocumento:** Es el atributo que contiene el numero d documento .
+- **idNacionalidad:** Es el atributo que indentifica la nacionalidad de la persona.
+- **idDominioMail:** Es el atributo que identifica el dominio del mail de la persona.
+- **nombre:** Es el atributo que contiene el nombre de la persona. 
+- **apellido:** Esel atributo que contiene el apellido de la persona.
+- **nacimiento:** Es el atributo que contiene la fecha del nacimiento de la persona.
+- **telefono1:** Es el  numero telefonico de la persona.
+- **telefono2:** Es otro numero telefonico de la persona.
+- **mail:** Es mail de la persona.
+- **idDomicilio:**es el atributo que idenifica el domicilio
+#### Relaciones
+- **idTipoDocumento** Es una FK de esta tabla, y el PK de la tabla tipoDeDocumento.
+- **idDomicilio** Es un FK en esta tabla, y el PK de la tabla Domicilio.
+- **idDominioMail** Es una FK en esta tabla, y el PK de la tabla dominioMail.
+- **idNacionalidad** Es una FK en esta tabla,y PK en la tabla Ncionalidad.
