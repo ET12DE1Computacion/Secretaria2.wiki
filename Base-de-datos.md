@@ -45,19 +45,19 @@ En esta tabla se almacena el tipo de documento que posee la persona.
 - **idTipoDocumento:** Es el atributo que contiene el documento expresado con valor numerico.
 - **tipoDocumento:** Es el atributo que indica si lapersona es de este pais o no.
 
-# Nacionalidad
+## Nacionalidad
 En esta tabla se almacena la nacionalidad de los alumnos.
 ### Atributos
 - **idNacionalidad:** Es el atributo que identifica la nacionalidad.
 - **Nacionalidad:** Es el atributo que contiene la nacionalidad.
 
-# DominioMail
+## DominioMail
 En esta tabla contiene los dominios de un mail: gmail. yahoo, etc.
 ### Atributos
 - **idDominioMail:** Es el atributo que identifica el dominio del mail.
 - **dominio:** Es el atributo que contiene el dominio del mail.
 
-# Domicilio
+## Domicilio
 En esta tabla contiene el lugar en el que esta actualmente viviendo la persona el domicilio.
 ### Atributos
 - **idDomicilio:** Es el atributo que identifica el Domicilio.
@@ -71,13 +71,13 @@ En esta tabla contiene el lugar en el que esta actualmente viviendo la persona e
 #### Relaciones
 - **idLocalidad** Es el FK de esta tabla, y el PK de la tabla localidad.
 
-# Localidad
+## Localidad
 En esta tabla contiene La localididad en la que se encuentra el domicilio de la persona.
 ### Atributos
 - **idLocalidad:** Es el atributo que identifica la localidad.
 - **localidad:** Es el atributo que contiene la localidad.
 
-# Persona
+## Persona
 En esta tabla representa a una individuo de la raza humana.
 ### Atributos
 - **idPersona:** Es el atributo que identifica a la persona.
@@ -97,3 +97,70 @@ En esta tabla representa a una individuo de la raza humana.
 - **idDomicilio** Es un FK en esta tabla, y el PK de la tabla Domicilio.
 - **idDominioMail** Es una FK en esta tabla, y el PK de la tabla dominioMail.
 - **idNacionalidad** Es una FK en esta tabla,y PK en la tabla Ncionalidad.
+
+# Secretaria
+## Seguimiento
+En esta tabla almacena los eventos del alumno ej un apercebimiento, un premio recibido por participar en una feriade ciencias.
+### Atributos
+- **idObservacion:** Es el atributo que identifica la observacion.
+- **legajo:** Es el atributo que contiene el legajo.
+- **observacion:** Es el atributo que contiene la descripsion del evento del alumno .
+- **fecha:** Es el atributo que contiene la fecha.
+#### Relaciones
+- **legajo** Es la FK de la tabla, y la PK de la tabla Alumno.
+
+## AptoMedico
+En esta tabla representa el apto medico del alumno .
+### Atributos
+- **idApto:** Es el atributo que identifica el Apto medico.
+- **legajo:** Es el atributo que contiene el legajo.
+- **presentacion:** Es el atributo contiene la fecha en la que el alumno presento el apto medico.
+- **vencemiento:** Es el atributo que contiene la fecha de vencimiento del apto medico.
+#### Relaciones
+- **legajo** Es la FK de la tabla, y la PK de la tabla Alumno.
+
+## Tutor
+En esta tabla representa al tutor.
+### Atributos
+- **idPersona:** Es el atributo que identifica a la persona.
+- **legajo:** Es el atributo que contiene el legajo.
+- **idTipoTutor:** Es el atributo identifica al tutor.
+#### Relaciones
+- **legajo** Es una FK de la tabla, y la PK de la tabla Alumno.
+- **IdPersona** Es una FK de la tabla, y la PK de la tabla Persona.
+- **idTipoTutor** es una FK de la tabla, y la PK de la tabla tipoTutor.
+
+## tipoTutor
+En esta tabla representa el tipo de tutor.
+### Atributos
+- **tipoTutor:** Es el atributo que contiene al tutor legal del alumno.
+- **idTipoTutor:** Es el atributo identifica al tutor.
+
+## Alumno
+En esta tabla representa a un alumno.
+### Atributos
+- **legajo:** Es el atributo que representa el legajo del alumno.
+- **idPersona:** Es el atributo identifica a la persona.
+- **idCursoActual:** Es el atributo que identifica al curso actual.
+- **libro:** Es el libro en la que se encuentra el alumno.
+- **folio:** Es la hoja en la que se encuentra el alumno
+#### Relaciones
+- **IdPersona** Es la FK de la tabla, y la PK de la tabla Persona.
+
+## Cursada
+En esta tabla almacena los cursos por los cuales paso el alumno.
+### Atributos
+- **legajo:** Es el atributo que representa el legajo del alumno.
+- **fecha:** Es el atributo que representa la fecha de cursada.
+- **idCurso:** Es el atributo que identifica al curso.
+- **cicloElectivo:** Es el ciclo electivo en el que cursa el alumno.
+#### Relaciones
+- **legajo** Es una FK de la tabla, y la PK de la tabla Alumno.
+- **Idcurso** Es una FK de la tabla, y la PK de la tabla Curso.
+
+## Curso
+Esta tabla Representa un curso.
+### Atributos
+- **idCurso:** Es el atributo que identifica el curso.
+- **anio:** Es el atributo que representa el anio del curso.
+- **division:** Es el atributo que representa la division del curso.
