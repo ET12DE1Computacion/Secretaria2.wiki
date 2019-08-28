@@ -23,13 +23,13 @@ En esta tabla se almacenan las faltas del alumno y almacenando: la fecha de la f
 
 ## TipoFalta
 En esta tabla se almacena los tipos de falta esto se refiere a que materia falto el alumno.
-### Atributos
+#### Atributos
 - **idTipoFalta:** Es el atributo que identifica el tipo de falta.
 - **tipoFalta:** Es el atributo que expresa la falta.
 
 ## AsistenciaCurso
 En esta tabla se almacena las asistencias tomadas en el curso a los alumnos.
-### Atributos
+#### Atributos
 - **idCurso:** Es el atributo que identifica al curso.
 - **fecha:** Es el atributo que contiene la fecha en la que se tomo lista.
 - **idTipoFalta:** Es el atributo que contiene si falto o no falto.
@@ -41,25 +41,25 @@ En esta tabla se almacena las asistencias tomadas en el curso a los alumnos.
 # Datos Personales
 ## TipoDocumento
 En esta tabla se almacena el tipo de documento que posee la persona.
-### Atributos
+#### Atributos
 - **idTipoDocumento:** Es el atributo que contiene el documento expresado con valor numerico.
 - **tipoDocumento:** Es el atributo que indica si lapersona es de este pais o no.
 
 ## Nacionalidad
 En esta tabla se almacena la nacionalidad de los alumnos.
-### Atributos
+#### Atributos
 - **idNacionalidad:** Es el atributo que identifica la nacionalidad.
 - **Nacionalidad:** Es el atributo que contiene la nacionalidad.
 
 ## DominioMail
 En esta tabla contiene los dominios de un mail: gmail. yahoo, etc.
-### Atributos
+#### Atributos
 - **idDominioMail:** Es el atributo que identifica el dominio del mail.
 - **dominio:** Es el atributo que contiene el dominio del mail.
 
 ## Domicilio
 En esta tabla contiene el lugar en el que esta actualmente viviendo la persona el domicilio.
-### Atributos
+#### Atributos
 - **idDomicilio:** Es el atributo que identifica el Domicilio.
 - **calle:** Es el atributo que contiene la calle en la que esta hubicado el domicilio.
 - **altura:** Es el atributo que contiene la Altura en la que esta hubicadoel domicilio .
@@ -73,13 +73,13 @@ En esta tabla contiene el lugar en el que esta actualmente viviendo la persona e
 
 ## Localidad
 En esta tabla contiene La localididad en la que se encuentra el domicilio de la persona.
-### Atributos
+#### Atributos
 - **idLocalidad:** Es el atributo que identifica la localidad.
 - **localidad:** Es el atributo que contiene la localidad.
 
 ## Persona
 En esta tabla representa a una individuo de la raza humana.
-### Atributos
+#### Atributos
 - **idPersona:** Es el atributo que identifica a la persona.
 - **idTipoDocumento:** Es el atributo que identifica al tipo de documento.
 - **nmrDocumento:** Es el atributo que contiene el numero d documento .
@@ -101,7 +101,7 @@ En esta tabla representa a una individuo de la raza humana.
 # Secretaria
 ## Seguimiento
 En esta tabla almacena los eventos del alumno ej un apercebimiento, un premio recibido por participar en una feriade ciencias.
-### Atributos
+#### Atributos
 - **idObservacion:** Es el atributo que identifica la observacion.
 - **legajo:** Es el atributo que contiene el legajo.
 - **observacion:** Es el atributo que contiene la descripsion del evento del alumno .
@@ -111,7 +111,7 @@ En esta tabla almacena los eventos del alumno ej un apercebimiento, un premio re
 
 ## AptoMedico
 En esta tabla representa el apto medico del alumno .
-### Atributos
+#### Atributos
 - **idApto:** Es el atributo que identifica el Apto medico.
 - **legajo:** Es el atributo que contiene el legajo.
 - **presentacion:** Es el atributo contiene la fecha en la que el alumno presento el apto medico.
@@ -121,7 +121,7 @@ En esta tabla representa el apto medico del alumno .
 
 ## Tutor
 En esta tabla representa al tutor.
-### Atributos
+#### Atributos
 - **idPersona:** Es el atributo que identifica a la persona.
 - **legajo:** Es el atributo que contiene el legajo.
 - **idTipoTutor:** Es el atributo identifica al tutor.
@@ -132,13 +132,13 @@ En esta tabla representa al tutor.
 
 ## tipoTutor
 En esta tabla representa el tipo de tutor.
-### Atributos
+#### Atributos
 - **tipoTutor:** Es el atributo que contiene al tutor legal del alumno.
 - **idTipoTutor:** Es el atributo identifica al tutor.
 
 ## Alumno
 En esta tabla representa a un alumno.
-### Atributos
+#### Atributos
 - **legajo:** Es el atributo que representa el legajo del alumno.
 - **idPersona:** Es el atributo identifica a la persona.
 - **idCursoActual:** Es el atributo que identifica al curso actual.
@@ -149,7 +149,7 @@ En esta tabla representa a un alumno.
 
 ## Cursada
 En esta tabla almacena los cursos por los cuales paso el alumno.
-### Atributos
+#### Atributos
 - **legajo:** Es el atributo que representa el legajo del alumno.
 - **fecha:** Es el atributo que representa la fecha de cursada.
 - **idCurso:** Es el atributo que identifica al curso.
@@ -160,7 +160,7 @@ En esta tabla almacena los cursos por los cuales paso el alumno.
 
 ## Curso
 Esta tabla Representa un curso.
-### Atributos
+#### Atributos
 - **idCurso:** Es el atributo que identifica el curso.
 - **anio:** Es el atributo que representa el anio del curso.
 - **division:** Es el atributo que representa la division del curso.
