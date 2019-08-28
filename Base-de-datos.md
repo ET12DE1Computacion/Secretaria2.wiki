@@ -21,6 +21,12 @@ En esta tabla se almacenan las faltas del alumno y almacenando: la fecha de la f
 - **idTipoFalta:** Es una FK en esta tabla, y PK en la tabla tipoFalta. 
 - **idTipoAusencia:** Es una FK en esta tabla, y una PK en la tabla tipoAusencia.
 
+## tipoFalta
+En esta tabla se almacena los tipos de falta esto se refiere a que materia falto el alumno.
+### Atributos
+- **idTipoFalta:** Es el atributo que identifica el tipo de falta.
+- **tipoFalta:** Es el atributo que expresa la falta.
+
 ## asistenciaCurso
 En esta tabla se almacena las asistencias tomadas en el curso a los alumnos.
 ### Atributos
@@ -30,13 +36,6 @@ En esta tabla se almacena las asistencias tomadas en el curso a los alumnos.
 #### Relaciones
 - **idCurso:** Es una FK en esta tabla, y es PK en la tabla Curso.
 - **idTipoFalta:** Es un FK en esta tabla, y es PK en la tabla detipoFalta. 
-
-## tipoFalta
-En esta tabla se almacena los tipos de falta esto se refiere a que materia falto el alumno.
-### Atributos
-- **idTipoFalta:** Es el atributo que identifica el tipo de falta.
-- **tipoFalta:** Es el atributo que expresa la falta.
-
 
 
 # Datos Personales
