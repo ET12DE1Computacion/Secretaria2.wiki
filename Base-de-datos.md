@@ -1,4 +1,33 @@
-#  Base de datos
+#  Entidades
+
+## Asistencia
+- [TipoAusencia](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#tipoausencia)
+- [TipoFalta](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#tipofalta)
+- [Falta](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#falta)
+- [AsistenciaCurso](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#asistenciacurso)
+
+## Datos Personales
+- [TipoDocumento](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#tipodocumento)
+- [Nacionalidad](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#nacionalidad)
+- [DominioMail](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#dominiomail)
+- [Domicilio](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#domicilio)
+- [Localidad](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#localidad)
+- [Persona](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#persona)
+
+## Secretaría
+- [Seguimiento](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#seguimiento)
+- [AptoMedico](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#aptomedico)
+- [Tutor](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#tutor)
+- [TipoTutor](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#tipotutor)
+- [Alumno](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#alumno)
+- [Cursada](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#cursada)
+- [Curso](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#curso)
+
+## DER (Diagrama Entidad Relación)
+![](https://github.com/ET12DE1Computacion/Secretaria/blob/master/doc/DER.png)
+
+***
+
 # Faltas
 ## TipoAusencia
 En esta tabla se almacenan los tipos de ausencias que se refiere alas llegadas tarde, ausencia con presencia, etc.
@@ -91,7 +120,7 @@ En esta tabla representa a una individuo de la raza humana.
 - **telefono1:** Es el  numero telefónico de la persona.
 - **telefono2:** Es otro numero telefónico de la persona.
 - **mail:** Es mail de la persona.
-- **idDomicilio:**es el atributo que identifica el domicilio
+- **idDomicilio:** es el atributo que identifica el domicilio
 #### Relaciones
 - **idTipoDocumento** Es una FK de esta tabla, y el PK de la tabla tipoDeDocumento.
 - **idDomicilio** Es un FK en esta tabla, y el PK de la tabla Domicilio.
