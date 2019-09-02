@@ -30,7 +30,7 @@
 
 # Faltas
 ## TipoAusencia
-En esta tabla se almacenan los tipos de ausencias que se refiere alas llegadas tarde, ausencia con presencia, etc.
+En esta tabla se almacenan los tipos de ausencias que se refiere a las llegadas tarde, ausencia con presencia, etc.
 #### Atributos
 - **idTipoAusencia:** Es el atributo con la que se identifica la ausencia.
 - **tipoAusencia:** Es el tipo se ausencia que puede tener el alumno.
@@ -72,7 +72,7 @@ En esta tabla se almacena las asistencias tomadas en el curso a los alumnos.
 En esta tabla se almacena el tipo de documento que posee la persona.
 #### Atributos
 - **idTipoDocumento:** Es el atributo que contiene el documento expresado con valor numérico.
-- **tipoDocumento:** Es el atributo que indica si la persona es de este país o no.
+- **tipoDocumento:** Es el atributo que representa si el documento es un pasaporte, DNI, Etc.
 
 ## Nacionalidad
 En esta tabla se almacena la nacionalidad de los alumnos.
