@@ -145,6 +145,7 @@ En esta tabla representa el apto medico del alumno .
 - **legajo:** Es el atributo que contiene el legajo.
 - **presentacion:** Es el atributo contiene la fecha en la que el alumno presento el apto medico.
 - **vencemiento:** Es el atributo que contiene la fecha de vencimiento del apto medico.
+- **observación:** Es el atributo que indica si el alumno posee alguna impedimento que lo limite a la hora de hacer ed.fisica.
 #### Relaciones
 - **legajo** Es la FK de la tabla, y la PK de la tabla Alumno.
 
