@@ -8,3 +8,4 @@
 [deploy]: https://github.com/ET12DE1Computacion/Secretaria/wiki/Deploy
 [basededatos]: https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos
 [aplicacion]: https://github.com/ET12DE1Computacion/Secretaria/wiki/Aplicaci%C3%B3n
+[Pantallas]: https://github.com/ET12DE1Computacion/Secretaria/wiki/Pantallas
