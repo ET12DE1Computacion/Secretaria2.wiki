@@ -3,6 +3,7 @@
 * [Deploy][deploy]
 * [Base de datos][basededatos]
 * [Aplicación][aplicacion]
+* [Pantallas][pantallas]
 
 [configuracion]: https://github.com/ET12DE1Computacion/Secretaria/wiki/Configuraci%C3%B3n
 [deploy]: https://github.com/ET12DE1Computacion/Secretaria/wiki/Deploy
