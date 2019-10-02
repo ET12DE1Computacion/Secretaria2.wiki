@@ -14,7 +14,7 @@ Curso_Alumno
 ![](https://github.com/ET12DE1Computacion/Secretaria/blob/master/doc/Pantallas/Localidad_Editar.png)
 
 ## Pantalla Nacionalidad
-![](https://github.com/ET12DE1Computacion/Secretaria/blob/master/doc/Pantallas/Nacionalidad_Editar.png)
+![](https://github.com/ET12DE1Computacion/Secretaria/blob/master/doc/Pantallas/Nacionalidad_Editar .png)
 
 ## Pantalla Seguimiento
 ![](https://github.com/ET12DE1Computacion/Secretaria/blob/master/doc/Pantallas/Seguimiento.png)
