@@ -1,1 +1,1 @@
-https://raw.githubusercontent.com/ET12DE1Computacion/Secretaria/master/doc/Pantallas/Alumno.png
+![](https://github.com/ET12DE1Computacion/Secretaria/blob/master/doc/Pantallas/Alumno.png)
