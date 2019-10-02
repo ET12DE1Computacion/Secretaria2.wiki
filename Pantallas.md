@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/ET12DE1Computacion/Secretaria/master/doc/Pantallas/Alumno.png
