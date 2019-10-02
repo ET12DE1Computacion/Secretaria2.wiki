@@ -80,12 +80,6 @@ En esta tabla se almacena la nacionalidad de los alumnos.
 - **idNacionalidad:** Es el atributo que identifica la nacionalidad.
 - **Nacionalidad:** Es el atributo que contiene la nacionalidad.
 
-## DominioMail
-En esta tabla contiene los dominios de un mail: gmail, yahoo, etc.
-#### Atributos
-- **idDominioMail:** Es el atributo que identifica el dominio del mail.
-- **dominio:** Es el atributo que contiene el dominio del mail.
-
 ## Domicilio
 En esta tabla contiene el lugar en el que esta actualmente viviendo la persona el domicilio.
 #### Atributos
