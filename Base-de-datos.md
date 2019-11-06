@@ -9,7 +9,6 @@
 ## Datos Personales
 - [TipoDocumento](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#tipodocumento)
 - [Nacionalidad](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#nacionalidad)
-- [DominioMail](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#dominiomail)
 - [Domicilio](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#domicilio)
 - [Localidad](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#localidad)
 - [Persona](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#persona)
@@ -24,7 +23,7 @@
 - [Curso](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#curso)
 
 ## DER (Diagrama Entidad Relación)
-![](https://github.com/ET12DE1Computacion/Secretaria/blob/master/doc/DER.png)
+![](https://github.com/ET12DE1Computacion/Secretaria/blob/master/doc/Database/der_06-11-19.png)
 
 ***
 
